@@ -1,0 +1,12 @@
+Welcome to the Macrotouch wiki!
+
+A Macro Pad is a simple device with programmable buttons to cause whatever actions the user desires on their host computer. There are various open-source versions of this that can be used on a variety of devices, including old phones or tablets. The most popular commercial offering of this is the Elgato Stream Deck: https://www.elgato.com/us/en/p/stream-deck 
+
+
+This project would include both a host PC application for configuring and responding to actions, and a mobile app or website that can be used to display the buttons and trigger the designated actions. This could also be expanded to work on more than just a single computer to be capable of controlling a complete home smart system.
+
+Current team:
+Kaden Keep
+Kyle Mac
+Fernando Messer
+Zachary Sandberg

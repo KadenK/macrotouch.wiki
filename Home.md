@@ -6,7 +6,7 @@ A Macro Pad is a simple device with programmable buttons to cause whatever actio
 This project would include both a host PC application for configuring and responding to actions, and a mobile app or website that can be used to display the buttons and trigger the designated actions. This could also be expanded to work on more than just a single computer to be capable of controlling a complete home smart system.
 
 Current team:
-  Kaden Keep
-  Kyle Mac
-  Fernando Messer
-  Zachary Sandberg
+* Kaden Keep
+* Kyle Mac
+* Fernando Messer
+* Zachary Sandberg

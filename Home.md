@@ -10,3 +10,6 @@ Current team: [[Team Org Chart]]
 * Kyle Mak
 * Fernando Messer
 * Zachary Sandberg
+
+## Progress Reports
+[Weekly Report 9/25/26](https://docs.google.com/spreadsheets/d/1pcZbwbd8-mMSugUilcrKY74DmtKfuHwDUzqitlXUR_A/edit?usp=sharing)

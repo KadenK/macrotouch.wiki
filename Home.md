@@ -7,6 +7,6 @@ This project would include both a host PC application for configuring and respon
 
 Current team: [[Team Org Chart]]
 * Kaden Keep
-* Kyle Mac
+* Kyle Mak
 * Fernando Messer
 * Zachary Sandberg

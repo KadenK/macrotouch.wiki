@@ -11,5 +11,8 @@ Current team: [[Team Org Chart]]
 * Fernando Messer
 * Zachary Sandberg
 
+## Architecture Diagrams
+C4 diagrams of our system architecture can be found here: [LikeC4 Architecture Diagrams](https://kadenk.github.io/macrotouch/docs/diagrams/#/view/index/)
+
 ## Progress Reports
 [Weekly Report 9/25/26](https://docs.google.com/spreadsheets/d/1pcZbwbd8-mMSugUilcrKY74DmtKfuHwDUzqitlXUR_A/edit?usp=sharing)

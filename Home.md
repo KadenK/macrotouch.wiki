@@ -15,7 +15,7 @@ Current team: [[Team Org Chart]]
 C4 diagrams of our system architecture can be found here: [LikeC4 Architecture Diagrams](https://kadenk.github.io/macrotouch/docs/diagrams/#/view/index/)
 
 ## Progress Reports
-[Weekly Report 9/25/26](https://docs.google.com/spreadsheets/d/1pcZbwbd8-mMSugUilcrKY74DmtKfuHwDUzqitlXUR_A/edit?usp=sharing)
+[Weekly Report 9/25/26](https://docs.google.com/spreadsheets/d/1pcZbwbd8-mMSugUilcrKY74DmtKfuHwDUzqitlXUR_A/edit?usp=sharing)\
 [Weekly Report 10/3/26](https://docs.google.com/spreadsheets/d/1N7__jYdgA22X4YsKo7WmIk27tPTro9A7r64sWGwylWA/edit?usp=sharing)
 
 ## Deliverable 3 - System Requirements

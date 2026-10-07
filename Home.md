@@ -22,4 +22,9 @@ C4 diagrams of our system architecture can be found here: [LikeC4 Architecture D
 [[System Requirements]]
 
 ## Gantt Chart
-<img width="2000" height="1310" alt="image" src="https://github.com/user-attachments/assets/45bdb2f9-7750-4df5-95ec-cc9516325a0a" />
+<img alt="image" src="https://github.com/user-attachments/assets/45bdb2f9-7750-4df5-95ec-cc9516325a0a" />
+
+## Pert Chart
+<img alt="pert" src="https://github.com/user-attachments/assets/280a6d45-9d0e-40c7-978c-4528da928181" />
+
+

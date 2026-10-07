@@ -20,3 +20,6 @@ C4 diagrams of our system architecture can be found here: [LikeC4 Architecture D
 
 ## Deliverable 3 - System Requirements
 [[System Requirements]]
+
+## Gantt Chart
+<img width="1536" height="1310" alt="image" src="https://github.com/user-attachments/assets/45bdb2f9-7750-4df5-95ec-cc9516325a0a" />

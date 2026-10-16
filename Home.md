@@ -11,21 +11,23 @@ Current team: [[Team Org Chart]]
 * Fernando Messer
 * Zachary Sandberg
 
-## Architecture Diagrams
-C4 diagrams of our system architecture can be found here: [LikeC4 Architecture Diagrams](https://kadenk.github.io/macrotouch/docs/diagrams/#/view/index/)
-
-## Progress Reports
+# Progress Reports
 [Weekly Report 9/25/26](https://docs.google.com/spreadsheets/d/1pcZbwbd8-mMSugUilcrKY74DmtKfuHwDUzqitlXUR_A/edit?usp=sharing)\
 [Weekly Report 10/3/26](https://docs.google.com/spreadsheets/d/1N7__jYdgA22X4YsKo7WmIk27tPTro9A7r64sWGwylWA/edit?usp=sharing)\
 [Weekly Report 10/10/26](https://docs.google.com/spreadsheets/d/1kTTcpDjuLPb-2V-ama0ymSznpWhzzl17-g0kuqMCGKM/edit?usp=sharing)\
 
-## Deliverable 3 - System Requirements
+# Deliverable 3 - System Requirements
 [[System Requirements]]
 
+# Deliverable 4 - Scheduling and Planning
 ## Gantt Chart
 <img alt="image" src="https://github.com/user-attachments/assets/45bdb2f9-7750-4df5-95ec-cc9516325a0a" />
 
 ## Pert Chart
 <img alt="pert" src="https://github.com/user-attachments/assets/280a6d45-9d0e-40c7-978c-4528da928181" />
 
+# Deliverable 5 - Architecture and Design
+[[Architecture and Design Document]]
+
+[Interactive architecture diagrams](https://kadenk.github.io/macrotouch/docs/diagrams/#/view/index/)
 

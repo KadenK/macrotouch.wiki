@@ -32,3 +32,5 @@ Current team: [[Team Org Chart]]
 
 [Interactive architecture diagrams](https://kadenk.github.io/macrotouch/docs/diagrams/#/view/index/)
 
+# Deliverable 6 - Test/SQA
+[MacroTouch Test Plan](https://docs.google.com/document/d/1t_NHqWtxru3U52mzgJoZiE9JfCG18sw3/edit?usp=sharing&ouid=109185228879650230566&rtpof=true&sd=true)\

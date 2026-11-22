@@ -19,7 +19,8 @@ Current team: [[Team Org Chart]]
 [Weekly Report 10/24/26](https://docs.google.com/spreadsheets/d/1hmoS14WDouB-0CEdqzqbikyQVWG7TFwm9Qh9XO_S9wo/edit?usp=sharing)\
 [Weekly Report 10/31/26](https://docs.google.com/spreadsheets/d/1wDAxn7ovJanWAChn2fMvUJTB2EbRJ571vSV_CjzmRmc/edit?usp=sharing)\
 [Weekly Report 11/07/26](https://docs.google.com/spreadsheets/d/1QxXX9TVwfzZxnCrUIO9j-D2dfgj3NSAQS-g9ikUndBs/edit?usp=sharing)\
-[Weekly Report 11/14/26](https://docs.google.com/spreadsheets/d/1SfdNtQoSQXnqvlxTPYLX28RO0QKiLPwrlySJzvPTwgg/edit?usp=sharing)
+[Weekly Report 11/14/26](https://docs.google.com/spreadsheets/d/1SfdNtQoSQXnqvlxTPYLX28RO0QKiLPwrlySJzvPTwgg/edit?usp=sharing)\
+[Weekly Report 11/21/26](https://docs.google.com/spreadsheets/d/1CWExhWLZpbYf94uKduYbGs7htrnF0BK_qVHl_k6KoxY/edit?usp=sharing)
 
 # Deliverable 3 - System Requirements
 [[System Requirements]]
